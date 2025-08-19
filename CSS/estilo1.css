@@ -1,0 +1,45 @@
+*{padding: 0px; margin: 0px ; border: 0px;}
+body{
+    background-color: gainsboro;
+}
+.caja1{
+    background-color:  darkcyan;
+    padding: 10px;
+    margin: 10px;
+
+}
+.caja2{
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.caja3{
+    background-color: darkslateblue;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.caja1-1{
+    background-color: aquamarine;
+}
+.hijo{
+    background-color: gray;
+    padding: 25px;
+}
+.nieto{
+    background-color: darkgray;
+    padding: 15px;
+}
+.bisnieto{
+    background-color:rgb(179, 200, 219);
+    padding: 15px;
+}
+.tataranieto{
+    background-color: black;
+    padding: 15px;
+}
+.ultimo{
+    background-color: indigo;
+    padding: 15px;
+}
